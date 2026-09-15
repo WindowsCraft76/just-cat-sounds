@@ -12602,6 +12602,138 @@
     "subtitle": "subtitles.block.generic.footsteps",
     "replace": true
   },
+  "block.poplar_leaves.ambient": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.block.poplar_leaves.ambient",
+    "replace": true
+  },
+  "block.poplar_leaves.break": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break",
+    "replace": true
+  },
+  "block.poplar_leaves.fall": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.fall",
+    "replace": true
+  },
+  "block.poplar_leaves.hit": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit",
+    "replace": true
+  },
+  "block.poplar_leaves.place": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place",
+    "replace": true
+  },
+  "block.poplar_leaves.step": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps",
+    "replace": true
+  },
   "block.portal.ambient": {
     "sounds": [
       {
@@ -13016,6 +13148,50 @@
       }
     ],
     "subtitle": "subtitles.block.pumpkin.carve",
+    "replace": true
+  },
+  "block.red_shrub.break": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break",
+    "replace": true
+  },
+  "block.red_shrub.place": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place",
     "replace": true
   },
   "block.redstone_torch.burnout": {
@@ -14712,6 +14888,116 @@
     "subtitle": "subtitles.block.shelf.take_item",
     "replace": true
   },
+  "block.shelf_mushroom.bounce": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.block.shelf_mushroom.bounce",
+    "replace": true
+  },
+  "block.shelf_mushroom.break": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break",
+    "replace": true
+  },
+  "block.shelf_mushroom.fall": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.fall",
+    "replace": true
+  },
+  "block.shelf_mushroom.place": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place",
+    "replace": true
+  },
+  "block.shelf_mushroom.step": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps",
+    "replace": true
+  },
   "block.shroomlight.break": {
     "sounds": [
       {
@@ -16250,6 +16536,138 @@
       }
     ],
     "subtitle": "subtitles.block.pressure_plate.click",
+    "replace": true
+  },
+  "block.straw_bed.break": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break",
+    "replace": true
+  },
+  "block.straw_bed.break_leave": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.block.straw_bed.break_leave",
+    "replace": true
+  },
+  "block.straw_bed.fall": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.fall",
+    "replace": true
+  },
+  "block.straw_bed.hit": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit",
+    "replace": true
+  },
+  "block.straw_bed.place": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place",
+    "replace": true
+  },
+  "block.straw_bed.step": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps",
     "replace": true
   },
   "block.sulfur.break": {
@@ -23289,6 +23707,94 @@
     "subtitle": "subtitles.entity.creeper.primed",
     "replace": true
   },
+  "entity.cushion.break": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.entity.cushion.break",
+    "replace": true
+  },
+  "entity.cushion.get_up": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.entity.cushion.get_up",
+    "replace": true
+  },
+  "entity.cushion.place": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.entity.cushion.place",
+    "replace": true
+  },
+  "entity.cushion.sit": {
+    "sounds": [
+      {
+        "name": "mob/cat/meow1",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow2",
+        "volume": 0.5
+      },
+      {
+        "name": "mob/cat/meow3",
+        "volume": 0.6
+      },
+      {
+        "name": "mob/cat/meow4",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.entity.cushion.sit",
+    "replace": true
+  },
   "entity.dolphin.ambient": {
     "sounds": [
       {
@@ -26804,6 +27310,7 @@
         "volume": 0.5
       }
     ],
+    "subtitle": "subtitles.entity.happy_ghast.riding",
     "replace": true
   },
   "entity.happy_ghast.unequip": {
@@ -28979,6 +29486,7 @@
         "volume": 0.5
       }
     ],
+    "subtitle": "subtitles.entity.nautilus.riding",
     "replace": true
   },
   "entity.nautilus.swim": {
